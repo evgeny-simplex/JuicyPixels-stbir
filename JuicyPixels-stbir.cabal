@@ -30,6 +30,8 @@ library
     cbits/stb_image_resize.c
   include-dirs:
     cbits/stb/
+  install-includes:
+    stb_image_resize.h
 
 test-suite scale-test
   type:                 exitcode-stdio-1.0
